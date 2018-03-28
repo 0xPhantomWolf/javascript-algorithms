@@ -10,19 +10,19 @@ export default class Queue {
   }
 
   peek() {
-    if (!this.linkedList.tail) {
+    if (!this.linkedList.head) {
       return null;
     }
 
-    return this.linkedList.tail.value;
+    return this.linkedList.head.value;
   }
 
-  add(value) {
+  enqueue(value) {
     this.linkedList.append({ value });
   }
 
-  remove() {
-    const removedTail = this.linkedList.deleteTail();
-    return removedTail ? removedTail.value : null;
+  dequeue() {
+    const removedHead = this.linkedList.deleteHead();
+    return removedHead ? removedHead.value : null;
   }
 }
