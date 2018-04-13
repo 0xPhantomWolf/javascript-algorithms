@@ -21,7 +21,7 @@ describe('BubbleSort', () => {
   });
 
   it('should visit EQUAL array element specified number of times', () => {
-    const expectedNumberOfVisits = 19;
+    const expectedNumberOfVisits = 20;
 
     SortTester.testAlgorithmTimeComplexity(
       BubbleSort,
@@ -31,7 +31,7 @@ describe('BubbleSort', () => {
   });
 
   it('should visit SORTED array element specified number of times', () => {
-    const expectedNumberOfVisits = 19;
+    const expectedNumberOfVisits = 20;
 
     SortTester.testAlgorithmTimeComplexity(
       BubbleSort,
@@ -41,7 +41,7 @@ describe('BubbleSort', () => {
   });
 
   it('should visit NOT SORTED array element specified number of times', () => {
-    const expectedNumberOfVisits = 266;
+    const expectedNumberOfVisits = 280;
 
     SortTester.testAlgorithmTimeComplexity(
       BubbleSort,
@@ -51,7 +51,7 @@ describe('BubbleSort', () => {
   });
 
   it('should visit REVERSE SORTED array element specified number of times', () => {
-    const expectedNumberOfVisits = 380;
+    const expectedNumberOfVisits = 400;
 
     SortTester.testAlgorithmTimeComplexity(
       BubbleSort,
