@@ -16,6 +16,10 @@ describe('BubbleSort', () => {
     SortTester.testSortWithCustomComparator(BubbleSort);
   });
 
+  it('should do stable sorting', () => {
+    SortTester.testSortStability(BubbleSort);
+  });
+
   it('should visit EQUAL array element specified number of times', () => {
     const expectedNumberOfVisits = 19;
 
