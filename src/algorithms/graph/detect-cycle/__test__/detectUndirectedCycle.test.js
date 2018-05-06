@@ -27,10 +27,15 @@ describe('detectUndirectedCycle', () => {
       .addEdge(edgeBC)
       .addEdge(edgeCD);
 
-    expect(detectUndirectedCycle(graph)).toBeFalsy();
+    expect(detectUndirectedCycle(graph)).toBeNull();
 
     graph.addEdge(edgeDE);
 
-    expect(detectUndirectedCycle(graph)).toBeTruthy();
+    expect(detectUndirectedCycle(graph)).toEqual({
+      B: vertexC,
+      C: vertexD,
+      D: vertexE,
+      E: vertexB,
+    });
   });
 });
